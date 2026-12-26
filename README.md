@@ -23,7 +23,7 @@ Monitor Core Web Vitals, Performance, Accessibility, Best Practices, and SEO in 
 
 Developed by **[Prime Web Labs](https://primeweblabs.com)** · [Download Latest Release](https://github.com/primeweblabs/pwl-web-vitals-tracker/releases/latest)
 
-[Metrics](#supported-core-web-vitals-and-performance-metrics) · [Content Types](#supported-content-types--urls) · [Features](#key-features) · [Screenshots](#screenshots) · [Performance Impact](#performance-impact-backend--frontend) · [Installation](#installation-on-wordpress) · [FAQs](#troubleshooting--faqs)
+[Metrics](#supported-core-web-vitals-and-performance-metrics) · [Content Types](#supported-content-types--urls) · [Features](#key-features) · [Performance Impact](#performance-impact-backend--frontend) · [Installation](#installation-on-wordpress) · [FAQs](#troubleshooting--faqs)
 
 Whether you need a **WordPress Core Web Vitals plugin**, a **WordPress PageSpeed Insights plugin**, or a complete **WordPress performance monitoring plugin**, **PWL Web Vitals Tracker** brings real-user CrUX data and Lighthouse diagnostics directly into your dashboard—with historical tracking and **CSV export** built in.
 
@@ -102,15 +102,6 @@ Unlike tools limited to basic pages, PWL Web Vitals Tracker supports auditing an
 - **Custom Button Labels:** Leave Check or View labels blank for compact icon-only buttons, or enter custom text.
 - **Frontend Admin Bar Quick Check:** Optional admin bar item for authorized logged-in users showing cached Mobile & Desktop scores and opening the report modal directly on the live site.
 - **Encrypted API Key Storage:** Encrypts your API key at rest using `libsodium` (with OpenSSL fallback) or supports defining `PWL_WVT_API_KEY` in `wp-config.php`.
-
-## Screenshots
-
-> Add your screenshot images under `docs/screenshots/` in the repository to render them directly on GitHub:
-
-1. **Main Dashboard with Performance Scores** — Inline Mobile & Desktop score badges, filters, and quick actions (`docs/screenshots/dashboard-scores.png`)
-2. **Mobile and Desktop Report Modal** — Category gauges, CrUX field distribution bars, lab metrics, and expandable audits (`docs/screenshots/report-modal.png`)
-3. **Historical Performance Logs** — Full-width searchable and filterable check history with CSV export (`docs/screenshots/history-logs.png`)
-4. **Plugin Settings Screen** — Tabbed configuration for API key, placements, history retention, report sections, and roles (`docs/screenshots/plugin-settings.png`)
 
 ## Performance Impact (Backend & Frontend)
 
