@@ -1,19 +1,26 @@
-# WP PageSpeed & CWV Tracker by Prime Web Labs
+# WP PageSpeed & CWV Tracker
+
+**Contributors:** primeweblabs  
+**Tags:** core web vitals, pagespeed insights, web performance, lighthouse, seo  
+**Requires at least:** 6.0  
+**Tested up to:** 7.2  
+**Requires PHP:** 7.4  
+**Stable tag:** 1.0.0  
+**License:** GPLv2 or later  
+**License URI:** https://www.gnu.org/licenses/gpl-2.0.html  
+
+Monitor Core Web Vitals, Performance, Accessibility, Best Practices, and SEO in WordPress via Google PageSpeed Insights API v5.
+
+## Description
 
 [![WordPress](https://img.shields.io/badge/WordPress-6.0%2B%20(Tested%207.2)-21759B?logo=wordpress&logoColor=white)](https://wordpress.org/)
 [![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/)
 [![License: GPL v2+](https://img.shields.io/badge/License-GPLv2%2B-blue.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
 [![Latest Release](https://img.shields.io/github/v/release/primeweblabs/wp-pagespeed-cwv-tracker?label=Release)](https://github.com/primeweblabs/wp-pagespeed-cwv-tracker/releases/latest)
 
-**WordPress Core Web Vitals & Google PageSpeed Insights v5 Plugin** — Monitor **Core Web Vitals** (**LCP**, **INP**, **CLS**), **Performance**, **Accessibility**, **Best Practices**, and **SEO** directly inside your WordPress admin using real-user **CrUX field data** and **Lighthouse diagnostics**.
-
-Developed by **[Prime Web Labs](https://primeweblabs.com)** · [Download Latest Release](https://github.com/primeweblabs/wp-pagespeed-cwv-tracker/releases/latest)
+**WordPress Core Web Vitals & Google PageSpeed Insights v5 Plugin** — Developed by **[Prime Web Labs](https://primeweblabs.com)** · [Download Latest Release](https://github.com/primeweblabs/wp-pagespeed-cwv-tracker/releases/latest)
 
 [Features](#key-features) · [How It Works](#how-it-works) · [Performance Impact](#performance-impact-backend--frontend) · [Installation](#installation-on-wordpress) · [Developer Reference](#developer-reference) · [FAQs](#troubleshooting--faqs)
-
----
-
-## Overview
 
 **WP PageSpeed & CWV Tracker** brings the official **Google PageSpeed Insights API v5** directly into your WordPress dashboard. Instead of manually copying URLs into external tools, site owners, SEO teams, and developers can audit **LCP**, **INP**, **CLS**, **FCP**, **TTFB**, **Performance**, **Accessibility**, **Best Practices**, and **SEO** right from posts, pages, custom post types, taxonomies, and custom URLs.
 
