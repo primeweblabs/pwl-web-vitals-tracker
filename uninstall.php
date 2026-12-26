@@ -17,6 +17,7 @@ delete_option( 'pwl_wvt_url_reports' );
 delete_option( 'pwl_wvt_meta_indexed' );
 delete_option( 'pwl_wvt_db_version' );
 delete_option( 'pwl_wvt_history_last_pruned' );
+delete_site_transient( 'pwl_wvt_github_release' );
 
 global $wpdb;
 // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.DirectDatabaseQuery.SchemaChange

@@ -10,6 +10,7 @@
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       pwl-web-vitals-tracker
+ * Update URI:        https://github.com/primeweblabs/pwl-web-vitals-tracker
  *
  * @package PWL_Web_Vitals_Tracker
  */
@@ -29,6 +30,7 @@ require_once PWL_WVT_PLUGIN_DIR . 'includes/class-pwl-wvt-api.php';
 require_once PWL_WVT_PLUGIN_DIR . 'includes/class-pwl-wvt-history.php';
 require_once PWL_WVT_PLUGIN_DIR . 'includes/class-pwl-wvt-placements.php';
 require_once PWL_WVT_PLUGIN_DIR . 'includes/class-pwl-wvt-ajax.php';
+require_once PWL_WVT_PLUGIN_DIR . 'includes/class-pwl-wvt-updater.php';
 
 /**
  * Sets default plugin options upon activation when none exist yet.
@@ -49,6 +51,11 @@ register_activation_hook( __FILE__, 'pwl_wvt_activate' );
  * @since 1.0.0
  */
 function pwl_wvt_init() {
+	if ( is_admin() ) {
+		$updater = new PWL_WVT_Updater( PWL_WVT_PLUGIN_FILE, PWL_WVT_VERSION );
+		$updater->init();
+	}
+
 	if ( ! PWL_WVT_Settings::current_user_can_access() ) {
 		return;
 	}
